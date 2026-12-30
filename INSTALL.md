@@ -1,10 +1,10 @@
 # Install, go back, remove
 
-Quit Ableton Live and other audio apps first.
+Save a copy of any project using an earlier beta, then quit Ableton Live and other audio apps. Use the same plug-in format when upgrading.
 
 ## Check the download (recommended)
 
-Compare the SHA-256 on the release page, or the one Jackson sent you, with your file.
+Compare the SHA-256 for your file with the value on the [release page](https://github.com/jwiley21/MassAbduction-Beta/releases).
 
 - Mac, in Terminal: type `shasum -a 256 ` with a space, drag the file in, press Return.
 - Windows, in PowerShell: `Get-FileHash <file>`
@@ -13,7 +13,7 @@ If they differ, do not install it.
 
 ## Mac
 
-You need macOS 10.13 or newer on Intel, 11 or newer on Apple silicon. The release page lists the versions it was actually tested on.
+You need macOS 10.13 or newer on Intel, 11 or newer on Apple silicon. Use one installation method. If you switch to the installer, remove any earlier manual copies from your user plug-in folders first.
 
 **Installer (easiest).** Open the `.pkg`. It installs for all users and asks for your Mac password, as Apple's installer always does:
 
@@ -34,11 +34,11 @@ The file is not code signed. If Smart App Control on Windows 11 blocks it, there
 
 ## Find it in Live
 
-Settings > Plug-Ins: turn on **Use VST3 Plug-In System Folders**, hold **Option** (Mac) or **Alt** (Windows) and click **Rescan**. Search for *Mass Abduction*.
+Settings > Plug-Ins: turn on **Use VST3 Plug-In System Folders**, hold **Option** (Mac) or **Alt** (Windows) and click **Rescan**. Search for *Mass Abduction*. Open SETTINGS in the plug-in and check the version against your download.
 
 ## Go back to an older beta
 
-Quit Live and install the older package from Releases. It replaces the newer one.
+Quit Live and reinstall the [previous beta](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.1.0-beta.1) using the same installation method. Check the version in SETTINGS.
 
 ## Remove
 

@@ -1,12 +1,19 @@
 # Mass Abduction beta
 
-Private tester downloads for **Mass Abduction**, a saturation and dynamics plug-in by Terrestrial Audio. Thank you for testing.
+A saturation and dynamics plug-in by **Terrestrial Audio**. Start with a kick, sub or drum bus. MASS adds density and grit. HEAT takes the sound from round and dark to bright and biting.
 
-1. Open [**Releases**](../../releases) and take the newest one.
-2. Mac: download the file ending in `macOS-Universal.pkg`. Windows: the one ending in `Windows-x64.zip`. Ignore the two "Source code" files GitHub adds; they only contain this page.
-3. Follow [INSTALL.md](INSTALL.md). This beta is not notarised or code signed, so your computer may warn about it or refuse it.
+## Download 0.2.1
 
-Please keep the files to yourself. The beta is unlocked, works offline and sends nothing.
+[Get the latest beta and checksums](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.2.1-beta.1) and follow the [installation guide](INSTALL.md).
+
+| System | Download |
+|---|---|
+| Windows x64, VST3 | `Windows-x64.zip` |
+| Mac, Intel or Apple silicon, VST3 and AU | `macOS-Universal.pkg` for installation or `macOS-Universal.zip` for manual copying |
+
+Choose one file. The two automatic GitHub source archives contain only these guides. The Windows build is unsigned. The Mac installer is unsigned and the plug-ins are ad-hoc signed without notarization. Some systems may block them. Keep your security protections on.
+
+**Coming from 0.1.0?** Bounce a reference and save a copy of your project first. Settings and automation carry over. The stronger MASS curve and wider HEAT range change the sound. In SETTINGS, check that the version reads 0.2.1.
 
 ## First sound
 
@@ -16,15 +23,17 @@ Put it on a bass or drum bus. Set **MASS 30** and leave **HEAT at 50**.
 |---|---|
 | MASS | How much. 0 is untouched, 15 warm, 30 heavier, 50 thick, 75 biting, 100 destroyed |
 | HEAT | What kind. 0 round and dark, 100 bright and biting. Needs some MASS |
-| OUTPUT | Final level. No limiter, so watch the red lamp |
+| OUTPUT | Final level. Watch OUT for overloads when boosting |
 | SETTINGS | MIX for parallel processing, Auto Gain, reduced motion, build number |
 | BYPASS | The untouched input, in time and at its original level |
 
-Shift-drag for fine adjustment, double-click to reset, click a number to type.
+Shift-drag for fine adjustment, double-click to reset, click a knob value to type.
+
+Click the IN or OUT meter to reset the held sample peaks. Auto Gain controls wet peaks before MIX and OUTPUT. Leave headroom for peaks between samples. For true-peak readings, use a separate meter after the plug-in.
 
 ## What to listen for
 
-Use a set you know well. Auto Gain keeps the level close, so BYPASS is a fair comparison. Try MASS at 15, 30, 50 and 75, with HEAT at 0, 50 and 100.
+Use a set you know well. Use BYPASS to compare at matched loudness. Try MASS at 15, 30, 50 and 75, with HEAT at 0, 50 and 100.
 
 1. **Kick.** Does the punch survive at 30? Where does it turn flat?
 2. **Sub.** Is the fundamental still solid? Can you hear it better on small speakers?
@@ -35,6 +44,8 @@ Use a set you know well. Auto Gain keeps the level close, so BYPASS is a fair co
 
 ## What to check
 
+- Leave a second of silence before a loud kick or sub. Does the first hit arrive at full strength?
+- Sweep MASS from 0 to 100 and back to 15. Sweep HEAT next. Listen for jumps or a delayed swell.
 - Automate MASS, HEAT, OUTPUT and BYPASS, slowly and in jumps. Any clicks?
 - Use two or more instances, one with its window open.
 - Save the set, quit Live, reopen. Same sound, same settings?
@@ -46,7 +57,7 @@ Stay with one format per Live set. The VST3 is the main one.
 
 ## Feedback
 
-Send this to Jackson, or open an issue here:
+Include these details with your feedback. Issues here are public, so leave out personal details and unreleased audio.
 
 ```
 Build number (SETTINGS panel):
@@ -67,4 +78,4 @@ Steps to repeat, from an empty set:
 Every time, or sometimes:
 ```
 
-A screenshot or a short bounce helps. On a Mac, crash reports are in Console > Crash Reports.
+A screenshot of the plug-in helps. Check it for private information before posting.
