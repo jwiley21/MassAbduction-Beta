@@ -2,9 +2,9 @@
 
 A saturation and dynamics plug-in by **Terrestrial Audio**. Start with a kick, sub or drum bus. MASS adds density and grit. HEAT takes the sound from round and dark to bright and biting.
 
-## Download 0.2.1
+## Download 0.2.2
 
-[Get the latest beta and checksums](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.2.1-beta.1) and follow the [installation guide](INSTALL.md).
+[Get the latest beta and checksums](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.2.2-beta.1) and follow the [installation guide](INSTALL.md).
 
 | System | Download |
 |---|---|
@@ -13,7 +13,13 @@ A saturation and dynamics plug-in by **Terrestrial Audio**. Start with a kick, s
 
 Choose one file. The two automatic GitHub source archives contain only these guides. The Windows build is unsigned. The Mac installer is unsigned and the plug-ins are ad-hoc signed without notarization. Some systems may block them. Keep your security protections on.
 
-**Coming from 0.1.0?** Bounce a reference and save a copy of your project first. Settings and automation carry over. The stronger MASS curve and wider HEAT range change the sound. In SETTINGS, check that the version reads 0.2.1.
+**New in 0.2.2:** the first hit after a break lands at full strength, channels above 0 dBFS keep their level, and the plug-in needs about a third of the CPU. The look and the controls are the same.
+
+**Coming from 0.2.1?** A running groove sounds the same. First hits after a pause come out louder at high MASS, and so do channels above 0 dBFS.
+
+**Coming from 0.1.0?** Bounce a reference and save a copy of your project first. Settings and automation carry over. The stronger MASS curve and wider HEAT range change the sound.
+
+After installing, check in SETTINGS that the version reads 0.2.2.
 
 ## First sound
 
@@ -29,7 +35,7 @@ Put it on a bass or drum bus. Set **MASS 30** and leave **HEAT at 50**.
 
 Shift-drag for fine adjustment, double-click to reset, click a knob value to type.
 
-Click the IN or OUT meter to reset the held sample peaks. Auto Gain controls wet peaks before MIX and OUTPUT. Leave headroom for peaks between samples. For true-peak readings, use a separate meter after the plug-in.
+Click the IN or OUT meter to reset the held sample peaks. Auto Gain controls wet peaks before MIX and OUTPUT: below 0 dBFS, or near the input peak if your channel is hotter than that. Leave headroom for peaks between samples. For true-peak readings, use a separate meter after the plug-in.
 
 ## What to listen for
 
@@ -44,10 +50,11 @@ Use a set you know well. Use BYPASS to compare at matched loudness. Try MASS at 
 
 ## What to check
 
-- Leave a second of silence before a loud kick or sub. Does the first hit arrive at full strength?
+- Stop a drum loop for half a bar, once in silence and once with a reverb tail or vinyl noise running on. Is the next hit as strong as it should be? At MASS 100 it is louder than the hits inside the loop. Does it stick out?
+- Push a channel to about +6 dBFS and set MASS to 3, then 30. Is it as loud as BYPASS?
 - Sweep MASS from 0 to 100 and back to 15. Sweep HEAT next. Listen for jumps or a delayed swell.
 - Automate MASS, HEAT, OUTPUT and BYPASS, slowly and in jumps. Any clicks?
-- Use two or more instances, one with its window open.
+- Use as many instances as your set needs, one with its window open. How is the CPU load?
 - Save the set, quit Live, reopen. Same sound, same settings?
 - Export audio and compare it with playback.
 - Resize the window, move it to another display, close and reopen it.

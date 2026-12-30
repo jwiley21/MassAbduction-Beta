@@ -38,7 +38,7 @@ Settings > Plug-Ins: turn on **Use VST3 Plug-In System Folders**, hold **Option*
 
 ## Go back to an older beta
 
-Quit Live and reinstall the [previous beta](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.1.0-beta.1) using the same installation method. Check the version in SETTINGS.
+Quit Live and reinstall the [previous beta, 0.2.1](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.2.1-beta.1), or [0.1.0](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.1.0-beta.1), using the same installation method. Check the version in SETTINGS.
 
 ## Remove
 
