@@ -2,9 +2,9 @@
 
 A saturation and dynamics plug-in by **Terrestrial Audio**. Start with a kick, sub or drum bus. MASS adds density and grit. HEAT takes the sound from round and dark to bright and biting.
 
-## Download 0.2.2
+## Download 0.3.0
 
-[Get the latest beta and checksums](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.2.2-beta.1) and follow the [installation guide](INSTALL.md).
+[Get the latest beta and checksums](https://github.com/jwiley21/MassAbduction-Beta/releases/tag/v0.3.0-beta.1) and follow the [installation guide](INSTALL.md).
 
 | System | Download |
 |---|---|
@@ -13,13 +13,13 @@ A saturation and dynamics plug-in by **Terrestrial Audio**. Start with a kick, s
 
 Choose one file. The two automatic GitHub source archives contain only these guides. The Windows build is unsigned. The Mac installer is unsigned and the plug-ins are ad-hoc signed without notarization. Some systems may block them. Keep your security protections on.
 
-**New in 0.2.2:** the first hit after a break lands at full strength, channels above 0 dBFS keep their level, and the plug-in needs about a third of the CPU. The look and the controls are the same.
+**New in 0.3.0** The wider window puts MIX and AUTO GAIN directly below the knobs. Click the gear for motion settings, wet gain and the build number. The plug-in keeps the 0.2.2 sound, parameter IDs and automation.
 
 **Coming from 0.2.1?** A running groove sounds the same. First hits after a pause come out louder at high MASS, and so do channels above 0 dBFS.
 
 **Coming from 0.1.0?** Bounce a reference and save a copy of your project first. Settings and automation carry over. The stronger MASS curve and wider HEAT range change the sound.
 
-After installing, check in SETTINGS that the version reads 0.2.2.
+After installing, click the gear and check that the version reads 0.3.0.
 
 ## First sound
 
@@ -30,12 +30,14 @@ Put it on a bass or drum bus. Set **MASS 30** and leave **HEAT at 50**.
 | MASS | How much. 0 is untouched, 15 warm, 30 heavier, 50 thick, 75 biting, 100 destroyed |
 | HEAT | What kind. 0 round and dark, 100 bright and biting. Needs some MASS |
 | OUTPUT | Final level. Watch OUT for overloads when boosting |
-| SETTINGS | MIX for parallel processing, Auto Gain, reduced motion, build number |
+| MIX | Blend the original and processed sound, from 0% (dry) to 100% (wet) |
+| AUTO GAIN | Match the processed level to the input before MIX and OUTPUT |
+| Gear | Reduce motion, check the wet gain adjustment and see the build number |
 | BYPASS | The untouched input, in time and at its original level |
 
 Shift-drag for fine adjustment, double-click to reset, click a knob value to type.
 
-Click the IN or OUT meter to reset the held sample peaks. Auto Gain controls wet peaks before MIX and OUTPUT: below 0 dBFS, or near the input peak if your channel is hotter than that. Leave headroom for peaks between samples. For true-peak readings, use a separate meter after the plug-in.
+Click the IN or OUT meter to reset the held sample peaks. Auto Gain controls wet peaks before MIX and OUTPUT. A channel above 0 dBFS can stay above 0 dBFS. Leave headroom for peaks between samples. For true-peak readings, use a separate meter after the plug-in.
 
 ## What to listen for
 
@@ -67,7 +69,7 @@ Stay with one format per Live set. The VST3 is the main one.
 Include these details with your feedback. Issues here are public, so leave out personal details and unreleased audio.
 
 ```
-Build number (SETTINGS panel):
+Build number (gear menu):
 Computer model, Apple silicon / Intel / PC:
 macOS or Windows version:
 Live version and edition:
